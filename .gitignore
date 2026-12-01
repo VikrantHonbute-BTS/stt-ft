@@ -1,0 +1,85 @@
+# ==============================
+# Environment variables & secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==============================
+# Python cache files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Virtual environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+myenv/
+
+# ==============================
+# Testing & coverage
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==============================
+# IDE & editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Downloaded audio & datasets
+# ==============================
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.zip
+
+# ==============================
+# Temporary files & outputs
+# ==============================
+tmp/
+temp/
+output/
+downloads/
+extracted/
+*.tmp
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Build & distribution
+# ==============================
+build/
+dist/
+*.egg-info/
+pip install -r requirements.txt
